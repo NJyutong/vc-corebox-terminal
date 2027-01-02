@@ -4,7 +4,7 @@
 
 <img src="docs/logo.png" alt="芯盒系统战术演算终端 Logo" width="140" />
 
-# 虚环（VirtualCircle）芯盒系统战术演算终端
+# vc-corebox · 虚环（VirtualCircle）芯盒系统战术演算终端
 
 **在浏览器中模拟摆盘、优化阵容、识别截图和查阅图鉴**
 
@@ -158,10 +158,10 @@ npm run check:backend
 
 ## 项目结构
 
-以下列出发布版的主要目录和文件。ZIP 中的 `public/assets/`、`public/data/` 和 `public/ocr/` 均为空目录。Git 不跟踪空目录，克隆仓库后可能看不到它们。
+`public/assets/`、`public/data/` 和 `public/ocr/` 用于存放本地图片与字体、游戏数据和 OCR 文件。这些资源目录不随仓库分发，接入方式见[快速开始](#快速开始)。
 
 ```text
-web-open-source/
+vc-corebox/
 ├── LICENSE                       # MITNC-1.1 许可证（原创代码）
 ├── docs/
 │   └── logo.png
@@ -179,9 +179,6 @@ web-open-source/
 ├── vite.config.ts                # Vite 构建、预加载与静态资源分发配置
 ├── route-pages.ts                # 生成各页面的静态 HTML
 ├── public/
-│   ├── assets/                        # 游戏图片和字体，因版权限制未附带
-│   ├── data/                          # 游戏数据，因版权限制未附带
-│   ├── ocr/                           # OCR 运行库和模型需另行准备
 │   ├── _headers
 │   ├── or-tools-wasm-LICENSE.txt
 │   ├── robots.txt
@@ -265,7 +262,9 @@ Copyright (c) 2026–2027 NJyutong
 
 原创 Web 代码按 [MITNC-1.1](LICENSE)（[MIT + No Capture](https://github.com/the-shop/mitnc/tree/v1.1)）公开源码。未被条款排除的使用者可按许可进行商业使用、修改和再分发。具体条件以 [LICENSE](LICENSE) 为准。
 
-项目 Logo 随源码提供，著作权归原作者所有。游戏资源和第三方软件不在本项目的代码许可范围内。依赖版本见 `package-lock.json`，各依赖沿用各自的许可。参见 [OR-Tools 许可](public/or-tools-wasm-LICENSE.txt)。
+**项目 Logo**（`docs/logo.png`、`public/terminal-logo.png`）的著作权归 **NJyutong** 所有。Logo 随源码提供，不适用代码许可证。
+
+游戏资源和第三方软件不在本项目的代码许可范围内。依赖版本见 `package-lock.json`，各依赖沿用各自的许可。参见 [OR-Tools 许可](public/or-tools-wasm-LICENSE.txt)。
 
 本仓库不提供游戏客户端、资源提取工具或私有资源下载地址。
 

@@ -4,7 +4,7 @@
 
 <img src="docs/logo.png" alt="VirtualCircle Corebox logo" width="140" />
 
-# Virtual Circle Corebox Terminal
+# vc-corebox · Virtual Circle Corebox Terminal
 
 **Simulate boards, optimize lineups, recognize screenshots and browse the catalog in your browser.**
 
@@ -145,10 +145,10 @@ npm run check:backend      # Engine and utility formatting
 
 ## Project structure
 
-The tree shows the main directories and files in the release. The ZIP includes empty `public/assets/`, `public/data/` and `public/ocr/` directories. Git does not track empty directories, so they may be absent from a clone.
+The repository omits three local resource directories. Use `public/assets/` for images and fonts, `public/data/` for game data, and `public/ocr/` for OCR files. See [Quick start](#quick-start) for setup instructions.
 
 ```text
-web-open-source/
+vc-corebox/
 ├── LICENSE                       # MITNC-1.1 license for original code
 ├── docs/
 │   └── logo.png
@@ -166,9 +166,6 @@ web-open-source/
 ├── vite.config.ts                # Build, preload and static asset settings
 ├── route-pages.ts                # Generate static HTML for each page
 ├── public/
-│   ├── assets/                        # Game artwork and fonts omitted for copyright reasons
-│   ├── data/                          # Game data omitted for copyright reasons
-│   ├── ocr/                           # Supply the OCR runtime and model separately
 │   ├── _headers
 │   ├── or-tools-wasm-LICENSE.txt
 │   ├── robots.txt
@@ -252,7 +249,9 @@ Copyright (c) 2026–2027 NJyutong
 
 The original Web code is available under [MITNC-1.1](LICENSE) ([MIT + No Capture](https://github.com/the-shop/mitnc/tree/v1.1)). The license permits commercial use, modification and redistribution by parties who are not excluded under its terms. See [LICENSE](LICENSE) for the full conditions.
 
-The project logo is included with the source and remains the copyright of its creator. The code license does not cover game assets or third-party software. Dependencies retain their own licenses. See `package-lock.json` for versions and the [OR-Tools license](public/or-tools-wasm-LICENSE.txt) for its terms.
+**NJyutong** owns the copyright to the **project logo** (`docs/logo.png`, `public/terminal-logo.png`). The logo is included with the source and is outside the scope of the code license.
+
+The code license does not cover game assets or third-party software. Dependencies retain their own licenses. See `package-lock.json` for versions and the [OR-Tools license](public/or-tools-wasm-LICENSE.txt) for its terms.
 
 This repository provides no game client, asset extraction tools or download links for private resources.
 

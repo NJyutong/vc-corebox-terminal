@@ -4,7 +4,7 @@
 
 <img src="docs/logo.png" alt="芯盒系統戰術演算終端 Logo" width="140" />
 
-# 虛環（VirtualCircle）芯盒系統戰術演算終端
+# vc-corebox · 虛環（VirtualCircle）芯盒系統戰術演算終端
 
 **在瀏覽器中模擬棋盤配置、最佳化陣容、辨識截圖及查閱圖鑑**
 
@@ -158,10 +158,10 @@ npm run check:backend
 
 ## 專案結構
 
-以下列出發行版的主要目錄與檔案。ZIP 中的 `public/assets/`、`public/data/` 和 `public/ocr/` 均為空目錄。Git 不追蹤空目錄，複製儲存庫後可能看不到這些目錄。
+`public/assets/`、`public/data/` 和 `public/ocr/` 用於存放本機圖片與字型、遊戲資料和 OCR 檔案。這些資源目錄未隨儲存庫提供，匯入方式請見[快速開始](#快速開始)。
 
 ```text
-web-open-source/
+vc-corebox/
 ├── LICENSE                       # MITNC-1.1 授權條款（原創程式碼）
 ├── docs/
 │   └── logo.png
@@ -179,9 +179,6 @@ web-open-source/
 ├── vite.config.ts                # Vite 建置、預載入與靜態資源分發設定
 ├── route-pages.ts                # 產生各頁面的靜態 HTML
 ├── public/
-│   ├── assets/                        # 遊戲圖片與字型，因著作權限制未附
-│   ├── data/                          # 遊戲資料，因著作權限制未附
-│   ├── ocr/                           # OCR 執行環境與模型需另行準備
 │   ├── _headers
 │   ├── or-tools-wasm-LICENSE.txt
 │   ├── robots.txt
@@ -265,7 +262,9 @@ Copyright (c) 2026–2027 NJyutong
 
 原創 Web 程式碼依 [MITNC-1.1](LICENSE)（[MIT + No Capture](https://github.com/the-shop/mitnc/tree/v1.1)）公開。未被條款排除的使用者可依授權進行商業使用、修改及再散布。詳細條件以 [LICENSE](LICENSE) 為準。
 
-專案 Logo 隨原始碼提供，著作權歸原作者所有。遊戲資源及第三方軟體不在本專案的程式碼授權範圍內。相依套件版本見 `package-lock.json`，各套件沿用各自的授權。參閱 [OR-Tools 授權條款](public/or-tools-wasm-LICENSE.txt)。
+**專案 Logo**（`docs/logo.png`、`public/terminal-logo.png`）的著作權歸 **NJyutong** 所有。Logo 隨原始碼提供，不適用程式碼授權條款。
+
+遊戲資源及第三方軟體不在本專案的程式碼授權範圍內。相依套件版本見 `package-lock.json`，各套件沿用各自的授權。參閱 [OR-Tools 授權條款](public/or-tools-wasm-LICENSE.txt)。
 
 本儲存庫不提供遊戲用戶端、資源擷取工具或私人資源下載連結。
 
