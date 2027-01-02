@@ -8,7 +8,10 @@
 
 **在瀏覽器中模擬棋盤配置、最佳化陣容、辨識截圖及查閱圖鑑**
 
-**版本** 1.6.2 · **平衡性更新** 2027.01.01 · **程式碼授權** [MITNC-1.1](LICENSE) · **線上網址** [corebox.cnquake.xyz](https://corebox.cnquake.xyz)
+![版本 1.6.2](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.6.2-blue)
+![平衡性更新 2027.01.01](https://img.shields.io/badge/%E5%B9%B3%E8%A1%A1%E6%80%A7%E6%9B%B4%E6%96%B0-2027.01.01-brightgreen)
+[![程式碼授權 MITNC-1.1](https://img.shields.io/badge/%E7%A8%8B%E5%BC%8F%E7%A2%BC%E6%8E%88%E6%AC%8A-MITNC--1.1-yellow)](LICENSE)
+[![線上網址 corebox.cnquake.xyz](https://img.shields.io/badge/%E7%B7%9A%E4%B8%8A%E7%B6%B2%E5%9D%80-corebox.cnquake.xyz-8A2BE2)](https://corebox.cnquake.xyz)
 
 [線上體驗](https://corebox.cnquake.xyz) · [頁面網址與部署](#頁面網址與部署) · [快速開始](#快速開始) · [核心功能](#核心功能) · [專案結構](#專案結構) · [授權條款與免責聲明](#授權條款與免責聲明)
 

@@ -8,7 +8,10 @@
 
 **Simulate boards, optimize lineups, recognize screenshots and browse the catalog in your browser.**
 
-**Version** 1.6.2 · **Balance update** 2027.01.01 · **Code license** [MITNC-1.1](LICENSE) · **Live site** [corebox.cnquake.xyz](https://corebox.cnquake.xyz)
+![Version 1.6.2](https://img.shields.io/badge/Version-1.6.2-blue)
+![Balance update 2027.01.01](https://img.shields.io/badge/Balance%20update-2027.01.01-brightgreen)
+[![Code license MITNC-1.1](https://img.shields.io/badge/Code%20license-MITNC--1.1-yellow)](LICENSE)
+[![Live site corebox.cnquake.xyz](https://img.shields.io/badge/Live%20site-corebox.cnquake.xyz-8A2BE2)](https://corebox.cnquake.xyz)
 
 [Open Terminal](https://corebox.cnquake.xyz) · [Page URLs and deployment](#page-urls-and-deployment) · [Quick start](#quick-start) · [Features](#features) · [Project structure](#project-structure) · [License and disclaimer](#license-and-disclaimer)
 

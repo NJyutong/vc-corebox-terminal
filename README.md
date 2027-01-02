@@ -8,7 +8,10 @@
 
 **在浏览器中模拟摆盘、优化阵容、识别截图和查阅图鉴**
 
-**版本** 1.6.2 · **平衡性更新** 2027.01.01 · **代码许可** [MITNC-1.1](LICENSE) · **在线地址** [corebox.cnquake.xyz](https://corebox.cnquake.xyz)
+![版本 1.6.2](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-1.6.2-blue)
+![平衡性更新 2027.01.01](https://img.shields.io/badge/%E5%B9%B3%E8%A1%A1%E6%80%A7%E6%9B%B4%E6%96%B0-2027.01.01-brightgreen)
+[![代码许可 MITNC-1.1](https://img.shields.io/badge/%E4%BB%A3%E7%A0%81%E8%AE%B8%E5%8F%AF-MITNC--1.1-yellow)](LICENSE)
+[![在线地址 corebox.cnquake.xyz](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E5%9C%B0%E5%9D%80-corebox.cnquake.xyz-8A2BE2)](https://corebox.cnquake.xyz)
 
 [在线体验](https://corebox.cnquake.xyz) · [页面地址与部署](#页面地址与部署) · [快速开始](#快速开始) · [核心功能](#核心功能) · [项目结构](#项目结构) · [许可与免责声明](#许可与免责声明)
 
